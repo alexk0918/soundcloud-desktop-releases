@@ -1,11 +1,11 @@
 {
-  "version": "0.7.4",
-  "notes": "Verified badges\n• Verified artists now have a blue check after their name.\n• Show who has Artist Pro or Artist in Settings → Preferences → Badges (off by default).\nA cleaner feed\n• No promoted tracks, and no uploads from people you don't follow.\nLink Up\n• Hosts can make admins, with the same controls as the host.\n• A dropped connection keeps its spot, and host, for a minute.\nAlso\n• A What's new page in the sidebar, a hardware acceleration setting, a smoother notifications list, and the count sits on the bell.",
-  "pub_date": "2026-11-28T07:15:39.490Z",
+  "version": "0.8.0",
+  "notes": "Messages\n• Your SoundCloud messages are in the app: open the green tab next to Link Up's.\n• Unread messages make the tab glow with a count, and New finds people you know first.\nMake it your color\n• Pick any accent color in Settings → Theme.\n• Advanced theming gives parts of the app their own colors.\nNew ways to see your music\n• Show playlists and Likes as a List, Waveforms or a Gallery of big covers.\n• Show the playing song's cover big in the sidebar.\nSettings\n• Only show What's new when there's something new, and About is now System.",
+  "pub_date": "2026-11-29T01:07:48.569Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM2lpUWd6VGIrZlUwc2lNTUVFUTNjcmc1b3Jtc0ZQRW1xVWZFWS9LSTNRUHFZbE5MUzhHREFpV1hUblVPZHFVRXFWWnFqcVVYU2c4dTU4U1ZPUmxjUkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODUwMTM5CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzAuNy40X3g2NC1zZXR1cC5leGUKQnkvQ0ZLV2ovTi9xR0ltL0U5Um5LV2plakZnMHVUWTZrQ3NaTngzRGFsRzN4dDlIZ2ZrVlRtaUljZEdybkxCdjhoZ0s1RXI2ck0xUGF2Y0Q2MUJLRHc9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-0.7.4.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM29mMXlOajlPMjc2SXhqZUZiZzl4dUN4ODBrRE9DNGxhUVZjcGNqVk9kMjFiN0hDZjJxNzZibzIxNmtmaXNGeDdDZzJheU0vU0RJR01KaGxpZDdJU3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE0NDY4CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzAuOC4wX3g2NC1zZXR1cC5leGUKL1VKbmhkL1k3OFRyYWttT1hNSW9nQktvZk1USFlUVm5rZE5DeTZzR24xVVFpblgvQUZGZVRXSitIMWI4RWFzeXpnbVRGNGxNR2FveTBHNm0zZllKRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-0.8.0.exe"
     }
   }
 }
