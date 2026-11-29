@@ -1,11 +1,11 @@
 {
-  "version": "0.8.1",
-  "notes": "Sounds\n• New messages make a sound. Pick Hey!, Bubble, Twinkle and more in Settings → Theme → Sounds, or turn it off.\n• When someone joins your Link Up, you'll hear \"Linked!\".\nA cleaner window\n• The app has its own title bar now, with the window buttons in the corner and more room for your music. Prefer the Windows bar? Settings → System → Window.\n• Alt+Tab and the taskbar show what's playing, as Artist - Song.",
-  "pub_date": "2026-11-29T03:47:47.832Z",
+  "version": "0.8.2",
+  "notes": "Messages\n• New messages show up faster: the app checks every 10 seconds, even while it's minimized.\n• In an open conversation, replies come through within a couple of seconds while you're chatting.\n• Fixed: messages from someone whose conversation you'd left open didn't always play a sound or show the badge. Closing Messages now takes you back to your inbox next time.\nSounds\n• Notification sounds start quieter (45%). Change it in Settings → Theme → Sounds.",
+  "pub_date": "2026-11-29T07:48:08.092Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3BYeUp0dzVUMmVLV1R1Y21oNzl4ek44UzViRHpaVzZHVGRDWjhGS0s5ZmRhTEZGSCt2VDNGMG1ncGpNRHRyNjVydkdORUdwcFc0UUdyN1ZDck9UMWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI0MDY3CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzAuOC4xX3g2NC1zZXR1cC5leGUKazBvdE9WcUtpTGE4UVdsVGpkcC9pTFVNOHN3eFVNZkxBNERDQk9CczRBZFZKSEJOU3NSem8yOW42bTY3R1lsakJPdjdjNnJlNVJreDI5ZE94Wk1UQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-0.8.1.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3FEd2Z2bVR5RDIzRW5XaWNWTk80US9lM293bnoxS3hJd29KbzNJVjAvOHgyZ0QwSWlKZXRoK0JBYWdxMC9sR0hXUHlpdWtyZUdBTVkycWVnK1ozWFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM4NDg4CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzAuOC4yX3g2NC1zZXR1cC5leGUKN3cyYm55MVZnbldUbDU2NGpRSWk2ZkU4Z2M4V2VRY2wxajJWdmh6Z3VEQjNibzFmZENwbFowcHJOOWNpSnRBakhEd1lLeWNaR0VMOFdNdVhpQjdaQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-0.8.2.exe"
     }
   }
 }
