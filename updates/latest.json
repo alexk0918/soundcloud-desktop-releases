@@ -1,11 +1,11 @@
 {
-  "version": "0.9.1",
-  "notes": "Friends:\n• Add friends in the app from the new Friends tab in Messages, a profile, or a right-click menu\n• Friend requests at the top of the Friends tab and in notifications\n• Listening notes show what friends are playing; play it, listen along, or message them\n• Invite a friend to your Link Up, or join theirs in one click\n• Settings → Preferences → Friends for requests and sharing\nMessages:\n• Send to… in any song's menu\n• Song links show as a small card with a play button\n• Right-click a chat or name for that person's menu\nSounds:\n• A Link Up invite sound: Join me!, a soft version, or the usual chimes\n• Hey! and Linked! are the defaults for new installs; your current sounds stay the same\nVisualizer:\n• A calm idle look when nothing is playing\n• The Fullscreen hint in the sidebar is gone",
-  "pub_date": "2026-12-02T08:14:31.620Z",
+  "version": "0.9.2",
+  "notes": "Friends:\n• Notes show what friends are playing as it changes\n• Friends who aren't playing show Last listened to, with how long ago; online friends come first\n• Add friend / Invite to the app shows within a second and updates by itself\n• Friends errors say what went wrong\nMessages:\n• New messages make a sound while Messages is open on your chats\nVisualizer:\n• Protected songs no longer go blank or max out the bars\n• It starts listening again after you switch speakers or headphones\nAround the app:\n• The favorite star's glow matches your theme color\n• Artist pages and the favorites box fit better in narrow windows\n• The loading screen uses your sidebar's color",
+  "pub_date": "2026-12-02T09:26:29.718Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM2pLbk9GZk1FdlF5RERjd0tKMVNnV1Q4RmpEbUpOUzZCNkJIUU5TQURxaWxrMXozYXp1SnlDUDQyVHhFZmw5NUo1Rm85YnhZdENsS1pSbDRML1VyblE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk5MjcxCWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzAuOS4xX3g2NC1zZXR1cC5leGUKem1YOVphQVpuUjZLYlhZdzRQbU1jcERHbnRqUFFVTi9OUnBjVEwyVWp5NjZGSlJaUS9GYWdxWi8zTjAvVjBXYXkrTTNjcnNkZ0xvZU9NMUdiRlVxQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-0.9.1.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3ZXT05UUXlXTmRlYUw1QjJoMlpFcTFsMVZVSVdIZzFVV1hhc2hsdTdON1hvOXM2U0hLczJzWmxaaFVEQ0lPVnczZEI5MjdHRWZFVDJ5cVhLdU1Mb0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAzNTg5CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzAuOS4yX3g2NC1zZXR1cC5leGUKdm5sQVo2M3BvWVk1KzFtNnVKNG1GdzgyNjZ6U01heHZQOEwxNWw4U01Xd1hKbko4Zi8wREdRUFFidzJCc0N5V1ZyUDE3UkdWd2FFei92UEJKdnVGQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-0.9.2.exe"
     }
   }
 }
