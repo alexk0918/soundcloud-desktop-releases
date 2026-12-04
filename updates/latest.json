@@ -1,11 +1,11 @@
 {
-  "version": "0.9.5",
-  "notes": "# Visualizer\n- Protected songs read the real sound much better: it moves smoothly instead of stuttering, and quiet parts no longer flip over to following the waveform.\n- If Windows plays a protected song from its own process (so the app's copy of its sound is silent), the visualizer listens to what's going to your speakers instead, and says so.\n# Playback\n- Protected songs start sooner, and the next one in your queue gets ready ahead of time, so songs that flow into each other change over quicker.\n# Recap and stats\n- Closing your Recap puts your song back right away, right where it was.\n- Each Recap slide plays a different song from your top 25 of the year.\n- **Your Top Songs** playlist for each year: your 50 most played, out with the Recap on December 1. Play it, or save it to your playlists.\n- Stats follow your Region settings: when the week starts, numbers, 12/24-hour times and dates.\n# Fixes\n- Adding a song a playlist already has asks first.\n- Right-click menus stay inside the window.\n- The Stats page no longer freezes when Friends isn't connected.",
-  "pub_date": "2026-12-04T01:36:13.152Z",
+  "version": "0.9.6",
+  "notes": "# Visualizer\n- Protected songs' bars reach the same height as other songs: when Windows hands over their sound quieter than it really is, the visualizer turns it back up to match the song.\n- Protected songs are heard from just the process playing them, so a call or another app's sound no longer gets into the bars. Your speakers are only listened to if that process can't be found, for that song only.\n# Fixes\n- The visualizer is in your theme's colors from the moment the app opens, with no flash of the default orange.",
+  "pub_date": "2026-12-04T05:34:03.490Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM203ejV1ZUFUU3l1b0JIMnBHMyt2T3d6N0lCUURFdVRrdm5oZGtCdnl5ejl4bWZ4VHlEMW9oOFRwOGVZT1o2ZkdlV2NoeGEvVmQxWHFaNmNKVUF4R2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ4MTczCWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzAuOS41X3g2NC1zZXR1cC5leGUKSlFMaEN6N2ladC9zL2xjVGxBRVVOT1crckp5dnpydHpvbFEvaHh6RVJvOUR3VkF0a0ZhZjYrUk9tOUkxVlcvQjNCTURaWUp3TngzTnkzMnpVbWhLQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-0.9.5.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM25ES1BqalVaQ0RWS2JtYzVJK0FQSWc0OFV4VHhTdkZ5V3R2cVlxcFp3OExwUjNKK0RCMXFzUmtQNXZHUHdkNS9ZSmxPWUpKV1VVZi9aZi90ZU56VFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzYyNDQzCWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzAuOS42X3g2NC1zZXR1cC5leGUKSTlzSlNYb1VBRmYvL0V4V1dpYmZ0Lysxd3cvU0pCSVZVR0tNRFpyL1BJbGVrQjFxdWFWUnFTNHR3SitJSGJTWkxPRGkxV1hXWlJVUWJ1WExyVGJ5QUE9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-0.9.6.exe"
     }
   }
 }
