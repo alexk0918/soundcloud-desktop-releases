@@ -1,11 +1,11 @@
 {
-  "version": "0.9.4",
-  "notes": "• New Stats page: minutes, top songs and artists, when you listen, your listening type, streaks and more\n• Your Recap: your year as a story with your songs playing along\n• Leaderboards with friends and everyone, and Top listeners on artist pages\n• Pick a status: Online, Idle, Do not disturb or Invisible\n• Cleaner friend notes, and the window drags by the update banner again",
-  "pub_date": "2026-12-03T07:21:10.130Z",
+  "version": "0.9.5",
+  "notes": "• Visualizer reads protected songs' real sound smoothly, and listens to your speakers if Windows keeps the app's copy silent\n• Protected songs start sooner, and the next song gets ready ahead of time\n• Closing the Recap puts your song back right where it was; each slide plays a different top-25 song\n• Your Top Songs playlist for each year\n• Stats follow your Region settings; adding a duplicate to a playlist asks first; menus stay on screen",
+  "pub_date": "2026-12-04T01:36:13.152Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3FNSVJVeFRpWHNSTnJ5c29HbTJxb2g2ZlJQd1M2S2RmcVVYa3B2ZjV3cFAyMSt6S01RQ0Ztam9vZjJtYVRuYmc3QVlMN1hQVU5EVFMySlYxMkt2MEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgyNDcwCWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzAuOS40X3g2NC1zZXR1cC5leGUKbnZyZTVta2czSUNZVE1GcGJ2WW5aa3QyNWo4aEF4bml1TlNteFJRV1FKMFNYSGpZUWREWmFqOU1FMGUrbkVENlFlZ3pQWGEzdGU5dy9XajdBS0xsQ1E9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-0.9.4.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM203ejV1ZUFUU3l1b0JIMnBHMyt2T3d6N0lCUURFdVRrdm5oZGtCdnl5ejl4bWZ4VHlEMW9oOFRwOGVZT1o2ZkdlV2NoeGEvVmQxWHFaNmNKVUF4R2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ4MTczCWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzAuOS41X3g2NC1zZXR1cC5leGUKSlFMaEN6N2ladC9zL2xjVGxBRVVOT1crckp5dnpydHpvbFEvaHh6RVJvOUR3VkF0a0ZhZjYrUk9tOUkxVlcvQjNCTURaWUp3TngzTnkzMnpVbWhLQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-0.9.5.exe"
     }
   }
 }
