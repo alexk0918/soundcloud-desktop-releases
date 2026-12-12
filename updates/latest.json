@@ -1,19 +1,19 @@
 {
-  "version": "1.0.2",
-  "notes": "# New\n- Report a bug or idea from your profile menu and What's new.\n# Fixes\n- Winter lights and icicles no longer cover the update bar.",
-  "pub_date": "2026-12-08T06:49:51.709Z",
+  "version": "1.1.0",
+  "notes": "# Studio\n- **Upload** is now **Studio**, with Uploads and Insights tabs. It opens on the one you used last.\n# Insights\n- Plays, likes, reposts, comments, downloads and new followers over 7 days, 30 days, 12 months or all time, compared with the period before.\n- A plays chart, your top tracks, and where plays come from: countries, cities, top listeners and playlists.\n- Right-click your own track › **Insights**, or click it in Top tracks, to see just that track.\n# Tutorials\n- A short tour of each page the first time you open it, or just the trickier parts. Skip any of them.\n- Replay it any time in Settings › Preferences › Tutorials.\n# Also new\n- **List, Waveforms or Gallery** wherever songs are listed: profiles, likes, playlists and more.\n- **Download file**: save a track's original to your Downloads, where the artist allows it.\n- **Open free download link** on tracks that have one.\n# Changes\n- \"Download\" in the track menu is now **Save for offline**.\n- Stats: You and Leaderboard share the same time ranges, and keep your pick when you switch.\n- Profile menu: statuses and Report a bug or idea each fit on one line.",
+  "pub_date": "2026-12-12T04:36:16.729Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM2xVcTFPQWlVMWJYbW5GQ2VJWm5JdmxtVXlScExGK0pLK3FRZTFtSXFqUDgyaGxTNThDK0V4NXJReFo4aEFycUVhQWkzai8zaTVqalZWV1RySGpvUWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEyNTgzCWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMC4yX3g2NC1zZXR1cC5leGUKMzk4cXU5LzBqSFRvbVNDNlhMZEJLclZMa051azRPcFY1Wk5rQVYxNTBqejdUQUE3ZjFCTFJ0c0pDTk01eFlyWXZFdVJMQ2s0NlJ3UGRERkNxYlAxQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.0.2.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM29aZis2cENITzlaSXpENzdXUkIrVW15aDNBZ2szdDlWT0M3R1YxV0Z5NERTT3JtYzFXK3NLa0YyR1dKV3V1WUh3ZGliSEdOSzBhSXdTMUxqSkRpdGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDUwMTU2CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMS4wX3g2NC1zZXR1cC5leGUKUnZxeWluQ21OTFoxczYyamFaQ0t4eWJselgyQTUzWTRNVUd4NWl5bnF4d3lYdzlZT3VYTUV5VTdjK2NwNVE5a0p2eHRZNXU2em5xR0Zlc1MyNFlxRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.1.0.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM2xVcTFPQWlVMWJYbW5GQ2VJWm5JdmxtVXlScExGK0pLK3FRZTFtSXFqUDgyaGxTNThDK0V4NXJReFo4aEFycUVhQWkzai8zaTVqalZWV1RySGpvUWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEyNTgzCWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMC4yX3g2NC1zZXR1cC5leGUKMzk4cXU5LzBqSFRvbVNDNlhMZEJLclZMa051azRPcFY1Wk5rQVYxNTBqejdUQUE3ZjFCTFJ0c0pDTk01eFlyWXZFdVJMQ2s0NlJ3UGRERkNxYlAxQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.0.2.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM29aZis2cENITzlaSXpENzdXUkIrVW15aDNBZ2szdDlWT0M3R1YxV0Z5NERTT3JtYzFXK3NLa0YyR1dKV3V1WUh3ZGliSEdOSzBhSXdTMUxqSkRpdGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDUwMTU2CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMS4wX3g2NC1zZXR1cC5leGUKUnZxeWluQ21OTFoxczYyamFaQ0t4eWJselgyQTUzWTRNVUd4NWl5bnF4d3lYdzlZT3VYTUV5VTdjK2NwNVE5a0p2eHRZNXU2em5xR0Zlc1MyNFlxRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.1.0.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3NROWVvUElML2NpRjk4OWliMTlOL0t3SVNhWUxWdTg5VTRGTnRIN1lPUjh1bHFsYk5mL2Fwdm5vYjR1NytIMkNJVFk1ajlzODE5Q2FRbnRGaUt3bndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEyNTg0CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMC4yX3g2NF9lbi1VUy5tc2kKVlhTcE5QelNVOE9rcmtQUktUWnRNT2hwR1ArUndOQy9FWWlmK2s3UXZVbHFEWURoUlhtMFNtR2liQ0JsQU55MUJuclRSb3h1K2tCdGxtQVRxL2U0Q2c9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-1.0.2.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3ZVQnl1ZHVUdkc0MFJVUkJVY3I5MGJoZktndmpZTGZTSENHbGo3V3pZalE5YzdkcXdXRFFJalp6VXVtVVhhRHMzTkw2VXNPcFJVa3Y5ZElpWEV5dkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDUwMTU2CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMS4wX3g2NF9lbi1VUy5tc2kKZTZXbFNNQXl6WEJycFo2c2N5TGRtSkpxTklvMEFrRC9ydktFMmVjVldoeWdON1BMQUVkK29IWmY4QzF5aTB5K0w1RVowdVFjYUQ3RnlqQnNhYXYwREE9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-1.1.0.msi"
     }
   }
 }
