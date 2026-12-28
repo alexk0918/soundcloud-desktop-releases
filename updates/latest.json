@@ -1,19 +1,19 @@
 {
-  "version": "1.2.6",
-  "notes": "# Changes\n- The + in the player turns into a checkmark when you add the song to a playlist.\n\n# Fixes\n- The volume slider reaches every percent with the mouse.\n- The heart and + line up with the other player controls.\n- What's new opens smoothly with hardware acceleration off.",
-  "pub_date": "2026-12-28T06:43:23.686Z",
+  "version": "1.2.7",
+  "notes": "# Changes\n- Page titles are the same size across the app.\n- Buttons in pop-ups, settings and on song pages are rounded like everywhere else.\n- On/off settings all use the same switch.\n- Public/Private looks the same when you create and edit a playlist.\n\n# Fixes\n- Everything on a song row fades in and out together again.\n- A song's waveform no longer stays behind when you move to another song.\n- The + turns into a checkmark as soon as you add a song.\n- Liked and Reposted light up on a song's page.\n- No more box around sliders when using the arrow keys.\n- The feed's view buttons stay next to the title in a narrow window.\n- Download on a song's page is dimmed when the song can't be downloaded.",
+  "pub_date": "2026-12-28T08:49:27.025Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3RPUzJGVEtiQ09ueHFDSDBuREFnRnRhbmlqZGNiU2J3ejBqeDJxOGhsS2tJOFpwV29COVJlWlNQWnJ6dGFRN1FKeGtpNE1MZkV0OW80MUhiMzRPUWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQwMTk0CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMi42X3g2NC1zZXR1cC5leGUKM0xLWDI1M3NGdTdCSFBzREJRdEZmczBGZElsQ3VDN2QrVHBrUG1VZlBlWWtHb2xpSEhsNzlJaWVJT0w1NGRJYnNmNXBaZVZkQTJVSkhMZ0JpMitGQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.2.6.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM2dLemlSeEVzQWdPU0dEVW81YkRoVzVaaXZ2WGdEQlM3TGxHSzZuNnQ2Y2xneS9oNUFJQm5sbGF0VjRKdSsvSThLbUI4MjVmTERmeCtNQkZTaVh5dXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3NzU5CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMi43X3g2NC1zZXR1cC5leGUKcFR0NGlJWVM1RWdzOFZRUVptL25PVks3MUZmdmlUb3lhdU9GMmxiQ1VwNlJ0SmhwZlhmMnhOR2I0TXlmK2J3akxIV1Y5a3FUZVM2V2tuVjVFKzZWRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.2.7.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3RPUzJGVEtiQ09ueHFDSDBuREFnRnRhbmlqZGNiU2J3ejBqeDJxOGhsS2tJOFpwV29COVJlWlNQWnJ6dGFRN1FKeGtpNE1MZkV0OW80MUhiMzRPUWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQwMTk0CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMi42X3g2NC1zZXR1cC5leGUKM0xLWDI1M3NGdTdCSFBzREJRdEZmczBGZElsQ3VDN2QrVHBrUG1VZlBlWWtHb2xpSEhsNzlJaWVJT0w1NGRJYnNmNXBaZVZkQTJVSkhMZ0JpMitGQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.2.6.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM2dLemlSeEVzQWdPU0dEVW81YkRoVzVaaXZ2WGdEQlM3TGxHSzZuNnQ2Y2xneS9oNUFJQm5sbGF0VjRKdSsvSThLbUI4MjVmTERmeCtNQkZTaVh5dXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3NzU5CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMi43X3g2NC1zZXR1cC5leGUKcFR0NGlJWVM1RWdzOFZRUVptL25PVks3MUZmdmlUb3lhdU9GMmxiQ1VwNlJ0SmhwZlhmMnhOR2I0TXlmK2J3akxIV1Y5a3FUZVM2V2tuVjVFKzZWRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.2.7.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM2crUnN5VVNCS0kvaHkzTERuZFN3M2M2SGdhbWt6eDZBRjdveUNoTG1zcC9LUGR1YVpmbUpjWnM5eXRZYXdMVk9LbTJTVXN4S0dtaWpubEVnUWpqSndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQwMTk0CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMi42X3g2NF9lbi1VUy5tc2kKYmJ1YS9BNGYvRFNBN2VwQTgvaGE5L2RaZ3liT3VXcGtqVkx4d0pjZ0o3VThlSkdTTEFPM2NOVzlKcGkrVWFaU2lSWW04NlFhRmVYbUxEVVpJSytOQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-1.2.6.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3ZUTXJLQzZRN0tsYUE0aGNZQzRua1hUcUlQSDVFbVpCMEtJSXQ1SmZMWmN2RnI2L2J3aUVYcDFnaTlxTUlrOTVMaVBCdzFHWlZLRm5YeUF5UUR6MkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3NzU5CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMi43X3g2NF9lbi1VUy5tc2kKL0xNa2doU0hxRDk5RWk0cFYxSEEybEN0QmMwVHNvMms3aGY1SDVOcDJrd0VLU1ovRUEwQzFDZTFmUkJpM1FpNXZYa2dCQUJsUHV5alpqTHVpYlZWRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-1.2.7.msi"
     }
   }
 }
