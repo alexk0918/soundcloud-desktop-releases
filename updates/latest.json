@@ -1,19 +1,19 @@
 {
-  "version": "1.2.7",
-  "notes": "# Changes\n- Page titles are the same size across the app.\n- Buttons in pop-ups, settings and on song pages are rounded like everywhere else.\n- On/off settings all use the same switch.\n- Public/Private looks the same when you create and edit a playlist.\n\n# Fixes\n- Everything on a song row fades in and out together again.\n- A song's waveform no longer stays behind when you move to another song.\n- The + turns into a checkmark as soon as you add a song.\n- Liked and Reposted light up on a song's page.\n- No more box around sliders when using the arrow keys.\n- The feed's view buttons stay next to the title in a narrow window.\n- Download on a song's page is dimmed when the song can't be downloaded.",
-  "pub_date": "2026-12-28T08:49:27.025Z",
+  "version": "1.3.0",
+  "notes": "# New\n- New Year's theme on January 1, with a ball drop at midnight. If you're not in the app, it plays when you're back that day.\n- On New Year's Day, like a song or click an empty spot to set off a firework.\n- Start radio: right-click a song, playlist or album to play more like it. Liked Songs has a Radio button.\n- Drag a playlist straight onto a category, no edit button needed.\n# Changes\n- The player just shows the heart. Point at the song and the + slides out.\n- A small check on the heart means the song is in one of your playlists.\n- When a playlist ends, autoplay plays songs like the whole playlist.\n- Recommended songs under a playlist play one after another.\n- Moving a playlist to a category can be undone.\n- The winter theme ends after December 30.\n- Drag scrolling and the visualizer move at the same speed on every monitor.\n# Fixes\n- Songs no longer get stuck after skipping.\n- Play and pause work while a song is loading.\n- No more orange corners on covers in the lyrics players.",
+  "pub_date": "2026-12-30T08:57:08.132Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM2dLemlSeEVzQWdPU0dEVW81YkRoVzVaaXZ2WGdEQlM3TGxHSzZuNnQ2Y2xneS9oNUFJQm5sbGF0VjRKdSsvSThLbUI4MjVmTERmeCtNQkZTaVh5dXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3NzU5CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMi43X3g2NC1zZXR1cC5leGUKcFR0NGlJWVM1RWdzOFZRUVptL25PVks3MUZmdmlUb3lhdU9GMmxiQ1VwNlJ0SmhwZlhmMnhOR2I0TXlmK2J3akxIV1Y5a3FUZVM2V2tuVjVFKzZWRGc9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.2.7.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3JuWlVDbEVTNmphOENXRHRBUlFaSHV3b3oxZkVnQVE5akRNRytxTWpGUnFDY0xUdFBUbWw1Q0VUSVJMd2xsWDVqUXRadk1Ed1B2TVBEZFFKT0hxRGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIxMDE5CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMy4wX3g2NC1zZXR1cC5leGUKZ0IvOXh0THJKVUsvZGFxYmRUYUhmMW8wWFhLSER5VEcrQmNHcjg2UGtSME9GRDZSQ2twNkZrYk9mQjVobTYxcXFtZ0xtakY3dDhRNEVxZXloYkZrQ1E9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.3.0.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM2dLemlSeEVzQWdPU0dEVW81YkRoVzVaaXZ2WGdEQlM3TGxHSzZuNnQ2Y2xneS9oNUFJQm5sbGF0VjRKdSsvSThLbUI4MjVmTERmeCtNQkZTaVh5dXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3NzU5CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMi43X3g2NC1zZXR1cC5leGUKcFR0NGlJWVM1RWdzOFZRUVptL25PVks3MUZmdmlUb3lhdU9GMmxiQ1VwNlJ0SmhwZlhmMnhOR2I0TXlmK2J3akxIV1Y5a3FUZVM2V2tuVjVFKzZWRGc9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.2.7.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3JuWlVDbEVTNmphOENXRHRBUlFaSHV3b3oxZkVnQVE5akRNRytxTWpGUnFDY0xUdFBUbWw1Q0VUSVJMd2xsWDVqUXRadk1Ed1B2TVBEZFFKT0hxRGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIxMDE5CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMy4wX3g2NC1zZXR1cC5leGUKZ0IvOXh0THJKVUsvZGFxYmRUYUhmMW8wWFhLSER5VEcrQmNHcjg2UGtSME9GRDZSQ2twNkZrYk9mQjVobTYxcXFtZ0xtakY3dDhRNEVxZXloYkZrQ1E9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-Setup-1.3.0.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM3ZUTXJLQzZRN0tsYUE0aGNZQzRua1hUcUlQSDVFbVpCMEtJSXQ1SmZMWmN2RnI2L2J3aUVYcDFnaTlxTUlrOTVMaVBCdzFHWlZLRm5YeUF5UUR6MkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3NzU5CWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMi43X3g2NF9lbi1VUy5tc2kKL0xNa2doU0hxRDk5RWk0cFYxSEEybEN0QmMwVHNvMms3aGY1SDVOcDJrd0VLU1ovRUEwQzFDZTFmUkJpM1FpNXZYa2dCQUJsUHV5alpqTHVpYlZWRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-1.2.7.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUlExRlJkZGYwM21Ga0xWQkdEaHBiWU1FMGIvOWtsWmNOd3hJc0l6T3RxODl0Vlp6SjJDMHowekNGM3VWNm1ocGVURVZ1dHJSVUc0eG8xNzduUlEzQWNnUitRVmk2bnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIxMDIwCWZpbGU6U291bmRDbG91ZCBEZXNrdG9wIFBlcnNvbmFsXzEuMy4wX3g2NF9lbi1VUy5tc2kKR3dpdzEvbWthWHc3NWxCNGQxdWdLQXBqWm9ubHpTdXRxV1o0bmt1K1dBSWN1TDNMNGVLRXBFTUhNNlNZdHpHUUFzWDB1c2hGU2tyTnFoeXp4d0hPRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/alexk0918/soundcloud-desktop-releases/main/updates/SoundCloud-Desktop-1.3.0.msi"
     }
   }
 }
